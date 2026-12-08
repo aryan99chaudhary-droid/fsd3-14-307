@@ -24,5 +24,6 @@ const fruits = () => {
     </div>
   )
 }
+<li key ={item.id} style={{color: 'red'}}>
 
 export default fruits
