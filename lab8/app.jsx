@@ -1,14 +1,17 @@
-export default function App() {
-    let counter = 10;
-    counter++;
-    console.log('counter:', counter);
+import { useState } from 'react';
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <>
+      <h1>Counter: {count}</h1>
+
+      <button onClick={() => setCount(count + 1)}>
+        Click Me
+      </button>
+    </>
+  );
 }
 
-return (
-    <>
-    <h1>Hello React</h1>
-    {/*Booklist/> */}
-    <h2>Counter: {counter}</h2>
-    <button onClick={() => console.log('clicked')}>Click Me</button>
-    </>
-)
+export default App;
