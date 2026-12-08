@@ -3,6 +3,7 @@ export default function App() {
     counter++;
     console.log('counter:', counter);
 }
+
 return (
     <>
     <h1>Hello React</h1>
